@@ -1,0 +1,91 @@
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+  Hello, I'm Muhammad Hilman Irwansyah
+  <img src="https://emojis.slackmojis.com/emojis/images/1600706728/10521/meow_code.gif?1600706728" width="30px">
+</h1>
+
+<h3 align="center">🌍 GIS Staff | Spatial Data Enthusiast | Mapping & Geospatial Analyst</h3>
+
+<p align="center">
+  Passionate about Geographic Information Systems (GIS), spatial analysis, and mapping technologies.  
+  Experienced in managing geospatial data, creating digital maps, and supporting data-driven decision making through GIS solutions.
+</p>
+
+---
+
+## 📬 Connect With Me
+
+<p align="left">
+<a href="https://github.com/hilmanirwan" target="_blank">
+  <img src="https://img.shields.io/badge/-Github-black?style=flat-square&logo=github">
+</a>
+
+<a href="https://www.linkedin.com/in/muhammad-hilman-irwansyah-2a4757403/" target="_blank">
+  <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:hmn.irwan@gmail.com">
+  <img src="https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=gmail&logoColor=white">
+</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+<img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
+
+- 🗺️ Currently working as a **GIS Staff**
+- 🌱 Interested in **Spatial Analysis, Remote Sensing, and Geospatial Technology**
+- 📍 Experienced in processing and visualizing geographic data
+- 🛰️ Passionate about digital mapping and location intelligence
+- 💬 Ask me about **GIS, Mapping, QGIS, ArcGIS, and Spatial Data**
+- 🎯 Always learning new technologies related to geospatial systems
+
+<br/>
+
+---
+
+## 🛠️ GIS & Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white">
+  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white">
+  <img src="https://img.shields.io/badge/Google%20Earth-4285F4?style=for-the-badge&logo=googleearth&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white">
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ToyibNurseha&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ToyibNurseha&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🌎 GIS Activities
+
+- 🗂️ Spatial Data Management
+- 🛰️ Satellite Imagery Analysis
+- 📌 Digital Mapping & Visualization
+- 🌐 Web GIS & Geospatial Applications
+- 📍 Coordinate & Survey Data Processing
+- 📈 Geospatial Reporting and Analysis
+
+---
+
+## 🎯 Motto
+
+> “Maps tell stories that numbers alone cannot explain.”
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ToyibNurseha&color=blue&style=flat-square">
+</p>
