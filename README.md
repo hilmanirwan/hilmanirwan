@@ -13,6 +13,16 @@
 
 ---
 
+## 🗺️ Selected GIS Projects
+
+| Project | My role | Key result |
+|---|---|---|
+| [Land use and spatial planning · Balikpapan](https://github.com/hilmanirwan/Perubahan-dan-Arahan-Penggunaan-Lahan) | GIS analyst | Mapped 16 major land-use transitions between 2014 and 2022. |
+| [Rice field mapping · Samarinda](https://github.com/hilmanirwan/Identifikasi-Lahan-Sawah) | Surveyor and cartographer | Mapped rice fields in Makroman using field measurements and satellite imagery. |
+| [Vegetation and surface temperature · Panimbang](https://github.com/hilmanirwan/Analisis-Suhu-Permukaan) | GIS analyst | Compared NDVI and land surface temperature in 2022 and 2026 using Google Earth Engine. |
+
+---
+
 ## 📬 Connect With Me
 
 <p align="left">
@@ -78,5 +88,5 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ToyibNurseha&color=blue&style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=hilmanirwan&color=blue&style=flat-square">
 </p>
