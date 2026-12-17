@@ -4,12 +4,26 @@
   <img src="https://emojis.slackmojis.com/emojis/images/1600706728/10521/meow_code.gif?1600706728" width="30px">
 </h1>
 
-<h3 align="center">🌍 Assistant Surveyor | Spatial Data Enthusiast | Mapping & Geospatial Analyst</h3>
+<h3 align="center">📐 Assistant Surveyor | 🌍 GIS, Mapping & Remote Sensing</h3>
 
 <p align="center">
-  Passionate about Geographic Information Systems (GIS), spatial analysis, and mapping technologies.<br>
-  Experienced in managing geospatial data, creating digital maps, and supporting data-driven decision making through GIS solutions.
+  I’m a Geodetic Engineering graduate working in construction surveying in Indonesia.<br>
+  I’m building a career in GIS by combining field measurements, drone imagery and satellite data to map land use and study how vegetation relates to surface temperature.
 </p>
+
+## 🏗️ Surveying Experience
+
+**📐 Assistant Surveyor · Greenhouse construction**<br>
+*Aug 2026 – Present*
+
+I check column elevations, layout angles and irrigation slopes against design drawings. I also verify that the column layout is square.
+
+**🌉 Surveyor · Bridges & tunnels**<br>
+*Feb 2023 – Apr 2026*
+
+I measured bridge geometry, supported structural testing and monitored movement during box tunnel jacking. I checked the survey data for errors and prepared technical reports.
+
+[More field projects](#field-projects) · [Survey equipment](#survey-equipment) · [GIS tools](#gis-tools)
 
 ---
 
@@ -39,21 +53,27 @@
 
 ---
 
-## 📬 Connect With Me
+<a id="field-projects"></a>
 
-<p align="left">
-<a href="https://github.com/hilmanirwan" target="_blank">
-  <img src="https://img.shields.io/badge/-Github-black?style=flat-square&logo=github">
-</a>
+## 🔭 Additional Field Projects
 
-<a href="https://www.linkedin.com/in/muhammad-hilman-irwansyah-2a4757403/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white">
-</a>
+| Period | Role | Fieldwork |
+|---|---|---|
+| Nov 2025 | **Surveyor** | Checked column positions and layout on a construction site. |
+| Dec 2022 | **Drone Pilot** | Planned flights in East Kalimantan, captured aerial imagery and checked image quality to produce base maps for land clearing. |
+| Sep 2022 | **Field Coordinator** | Coordinated GPS checks of mining permit boundaries and supervised the staking of backsight reference points. |
+| 2022 | **Surveyor & Cartographer** | Recorded rice field boundaries with GPS and combined the measurements with satellite imagery to map agricultural land in Makroman. |
+| Sep – Dec 2021 | **Assistant Surveyor** | Supported road stakeout and leveling. |
 
-<a href="mailto:hmn.irwan@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=gmail&logoColor=white">
-</a>
-</p>
+<a id="survey-equipment"></a>
+
+## 🛠️ Survey equipment & software
+
+- 📡 **Positioning** · Geodetic GPS for static and RTK surveys, GPS navigation
+- 🔭 **Surveying** · Total station, digital theodolite and automatic level
+- 🛰️ **Aerial mapping** · UAV flight planning, image acquisition and quality checks
+
+I use Excel to organize survey measurements, Word for technical reports and PowerPoint to present findings.
 
 ---
 
@@ -61,7 +81,7 @@
 
 <img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
 
-I’m building a career in **GIS** by combining field surveys with satellite imagery to study land use, vegetation and surface temperature.
+I’m a **spatial data enthusiast** and **geospatial analyst** interested in mapping technologies. I manage spatial data and create digital maps that help people make decisions about land use.
 
 - 🗺️ Currently working as an **Assistant Surveyor**
 - 🌱 Interested in **Spatial Analysis, Remote Sensing, and Geospatial Technology**
@@ -70,9 +90,11 @@ I’m building a career in **GIS** by combining field surveys with satellite ima
 - 💬 Ask me about **GIS, Mapping, QGIS, ArcGIS, and Spatial Data**
 - 🎯 Always learning new technologies related to geospatial systems
 
-<br/>
+<br clear="both">
 
 ---
+
+<a id="gis-tools"></a>
 
 ## 🛠️ GIS & Tech Stack
 
@@ -100,27 +122,28 @@ I’m building a career in **GIS** by combining field surveys with satellite ima
 
 ---
 
-## 🏗️ Field experience
-
-| Area | What I did |
-|---|---|
-| Construction | Since August 2026, I have checked greenhouse column elevations, layout angles and irrigation slopes against design drawings. I previously supported road stakeout and leveling. |
-| Infrastructure | As a surveyor from February 2023 to April 2026, I surveyed bridge geometry, monitored structural movement during box tunnel jacking and prepared technical reports. |
-| Mining | As field coordinator, I organized GPS checks of permit boundary points and supervised the staking of backsight reference points. |
-| UAV mapping | As a drone pilot in East Kalimantan, I planned flights, captured aerial imagery and checked image quality for base maps used in land-clearing planning. |
-
-## 🛠️ Survey equipment & software
-
-- 📡 **Positioning** · Geodetic GPS for static and RTK surveys, GPS navigation
-- 🔭 **Surveying** · Total station, digital theodolite and automatic level
-- 🛰️ **Aerial mapping** · UAV flight planning, image acquisition and quality checks
-
-I use Excel to organize survey measurements, Word for technical reports and PowerPoint to present findings.
-
 ## 🎓 Education
 
 - **Bachelor of Geodetic Engineering (S.T.)** · Universitas Winaya Mukti, 2026
 - **Diploma III in Geomatics Technology (A.Md.T.)** · Politeknik Pertanian Negeri Samarinda, 2022
+
+---
+
+## 📬 Connect With Me
+
+<p align="left">
+<a href="https://github.com/hilmanirwan" target="_blank">
+  <img src="https://img.shields.io/badge/-Github-black?style=flat-square&logo=github">
+</a>
+
+<a href="https://www.linkedin.com/in/muhammad-hilman-irwansyah-2a4757403/" target="_blank">
+  <img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:hmn.irwan@gmail.com">
+  <img src="https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=gmail&logoColor=white">
+</a>
+</p>
 
 ---
 
