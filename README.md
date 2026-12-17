@@ -60,10 +60,12 @@
 
 <img align="right" width="270" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
 
-- 📐 **Assistant Surveyor** since August 2026
-- 🌉 **Surveyor** for bridge and tunnel projects from February 2023 to April 2026
-- 🚁 **Drone pilot** for aerial mapping in East Kalimantan
-- 📍 **Field coordinator** for mining permit boundary surveys
+- 🎯 I’m building a career in **GIS**, with a focus on **spatial analysis and remote sensing**.
+- 📐 I’ve worked as an **Assistant Surveyor** since August 2026.
+- 🗺️ I use field measurements and satellite imagery to map land use and visualize geographic data.
+- 🛰️ I’m especially interested in how vegetation and land use shape local temperatures.
+- 🌱 I’m exploring **digital mapping, location intelligence and geospatial technology**.
+- 💬 Ask me about **GIS, QGIS, ArcGIS** or working with **spatial data**.
 
 <br clear="both">
 
@@ -72,9 +74,9 @@
 | Area | What I did |
 |---|---|
 | Construction | Checked greenhouse column elevations, layout squareness and irrigation slopes. Supported road stakeout and leveling. |
-| Infrastructure | Surveyed bridge geometry, monitored structural movement during box tunnel jacking and prepared technical reports. |
-| Mining | Coordinated GPS checks of permit boundary points and supervised the staking of backsight reference points. |
-| UAV mapping | Planned flights, captured aerial imagery and checked image quality for base maps used in land-clearing planning. |
+| Infrastructure | As a surveyor from February 2023 to April 2026, I surveyed bridge geometry, monitored structural movement during box tunnel jacking and prepared technical reports. |
+| Mining | As field coordinator, I organized GPS checks of permit boundary points and supervised the staking of backsight reference points. |
+| UAV mapping | As a drone pilot in East Kalimantan, I planned flights, captured aerial imagery and checked image quality for base maps used in land-clearing planning. |
 
 ## 🛠️ Survey equipment & software
 
