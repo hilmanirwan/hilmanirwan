@@ -23,6 +23,16 @@ I check column elevations, layout angles and irrigation slopes against design dr
 
 I measured bridge geometry, supported structural testing and monitored movement during box tunnel jacking. I checked the survey data for errors and prepared technical reports.
 
+### 📂 Surveying Case Studies
+
+Each project pairs my field experience with a short method guide and a simulated dataset.
+
+| Project | Try the calculation |
+|---|---|
+| [🌉 Bridge monitoring](https://github.com/hilmanirwan/Bridge-Deformation-Monitoring) | Separate horizontal displacement from changes in elevation. |
+| [📍 Mining boundary survey](https://github.com/hilmanirwan/Mining-Boundary-Survey) | Compare planned and observed positions on a local grid. |
+| [🚁 UAV mapping](https://github.com/hilmanirwan/UAV-Aerial-Mapping) | Find the coverage gap hidden by a 95% image acceptance rate. |
+
 [More field projects](#field-projects) · [Survey equipment](#survey-equipment) · [GIS tools](#gis-tools)
 
 ---
