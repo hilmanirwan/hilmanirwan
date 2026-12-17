@@ -21,6 +21,22 @@
 | [Rice field mapping · Samarinda](https://github.com/hilmanirwan/Identifikasi-Lahan-Sawah) | Surveyor and cartographer | Mapped rice fields in Makroman using field measurements and satellite imagery. |
 | [Vegetation and surface temperature · Panimbang](https://github.com/hilmanirwan/Analisis-Suhu-Permukaan) | GIS analyst | Compared NDVI and land surface temperature in 2022 and 2026 using Google Earth Engine. |
 
+### 📸 Map previews
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/hilmanirwan/Perubahan-dan-Arahan-Penggunaan-Lahan"><strong>Balikpapan</strong><br><br><img width="300" alt="Land use in 2014 and 2022" src="https://raw.githubusercontent.com/hilmanirwan/Perubahan-dan-Arahan-Penggunaan-Lahan/main/assets/penggunaan.jpg"></a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/hilmanirwan/Identifikasi-Lahan-Sawah"><strong>Samarinda</strong><br><br><img width="300" alt="Rice field boundaries in Makroman" src="https://raw.githubusercontent.com/hilmanirwan/Identifikasi-Lahan-Sawah/main/assets/makroman-01.jpg"></a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/hilmanirwan/Analisis-Suhu-Permukaan"><strong>Panimbang</strong><br><br><img width="300" alt="Land surface temperature in 2026" src="https://raw.githubusercontent.com/hilmanirwan/Analisis-Suhu-Permukaan/main/assets/lst-2026.png"></a>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 📬 Connect With Me
